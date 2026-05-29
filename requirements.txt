@@ -1,2 +1,2 @@
-# list of all the dependecies
-
+# list of all dependencies
+notebook>=7.5.6
